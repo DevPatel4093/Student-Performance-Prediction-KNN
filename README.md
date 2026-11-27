@@ -1,4 +1,4 @@
-# Student Academic Performance Prediction Using K-Nearest Neighbors (KNN)
+# Student Academic Performance Prediction 🎓📊 Using K-Nearest Neighbors (KNN)
 
 ## 📌 Project Overview
 
